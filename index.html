@@ -5,9 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Riverbend Yoga Studio offers calm, inclusive yoga classes for beginners, busy professionals, and older adults.">
   <title>Home | Riverbend Yoga Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Nunito:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <img src="media/yoga-logo_c.png" alt="Riverbend Yoga Studio logo" width="200" height="145">
     <nav aria-label="Main navigation">
       <ul>
@@ -22,13 +26,15 @@
   <main>
     <h1>Welcome to Riverbend Yoga Studio</h1>
 
-    <section>
-      <h2>Our Mission</h2>
-      <p>At Riverbend, our mission is to make yoga calm, welcoming, and accessible to every body. We offer a supportive space where you can slow down, breathe, and build strength and flexibility at your own pace.</p>
+    <section class="split">
+      <div class="split-text">
+        <h2>Our Mission</h2>
+        <p>At Riverbend, our mission is to make yoga calm, welcoming, and accessible to every body. We offer a supportive space where you can slow down, breathe, and build strength and flexibility at your own pace.</p>
+      </div>
       <img src="media/yoga-studio_c.png" alt="Bright, quiet studio room with yoga mats laid out on a wooden floor in front of large windows overlooking green hills" width="600" height="343">
     </section>
 
-    <section>
+    <section class="highlight">
       <h2>New to Yoga? You Are Welcome Here</h2>
       <p>You do not need to be flexible, fit, or experienced to start. Our instructors offer options for every pose, and chairs, blocks, and blankets are always available. Many of our students are complete beginners, busy professionals looking to unwind, or older adults looking for gentle movement.</p>
       <ul>
@@ -38,14 +44,16 @@
       </ul>
     </section>
 
-    <section>
+    <section class="split">
       <h2>Featured Class: Gentle Flow for Beginners</h2>
       <picture>
         <source media="(min-width: 800px)" srcset="media/yoga-feature-large_c.png">
         <img src="media/yoga-feature-small_c.png" alt="Yoga student balancing in crow pose with hands on the mat, knees resting on bent arms, in a sunlit studio" width="400" height="400">
       </picture>
-      <p>Our most popular class for newcomers. Gentle Flow combines slow, mindful movement with breathing practice to build confidence step by step. Each 60-minute session ends with a guided relaxation.</p>
-      <p><a href="services.html">See all class types and pricing</a></p>
+      <div class="split-text">
+        <p>Our most popular class for newcomers. Gentle Flow combines slow, mindful movement with breathing practice to build confidence step by step. Each 60-minute session ends with a guided relaxation.</p>
+        <p><a class="button" href="services.html">See all class types and pricing</a></p>
+      </div>
     </section>
 
     <section>
@@ -59,37 +67,39 @@
 
     <section>
       <h2>Weekly Schedule Overview</h2>
-      <table>
-        <caption>Regular weekly classes at Riverbend Yoga Studio</caption>
-        <thead>
-          <tr>
-            <th scope="col">Day</th>
-            <th scope="col">Morning</th>
-            <th scope="col">Evening</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Monday and Wednesday</th>
-            <td>9:30 AM Gentle Flow</td>
-            <td>6:30 PM Vinyasa</td>
-          </tr>
-          <tr>
-            <th scope="row">Tuesday and Thursday</th>
-            <td>10:00 AM Chair Yoga</td>
-            <td>7:00 PM Restorative</td>
-          </tr>
-          <tr>
-            <th scope="row">Saturday</th>
-            <td>9:00 AM Beginner Basics</td>
-            <td>No evening class</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <caption>Regular weekly classes at Riverbend Yoga Studio</caption>
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Morning</th>
+              <th scope="col">Evening</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Monday and Wednesday</th>
+              <td>9:30 AM Gentle Flow</td>
+              <td>6:30 PM Vinyasa</td>
+            </tr>
+            <tr>
+              <th scope="row">Tuesday and Thursday</th>
+              <td>10:00 AM Chair Yoga</td>
+              <td>7:00 PM Restorative</td>
+            </tr>
+            <tr>
+              <th scope="row">Saturday</th>
+              <td>9:00 AM Beginner Basics</td>
+              <td>No evening class</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>Riverbend Yoga Studio, 12 River Lane, Riverbend</p>
     <p>Phone: <a href="tel:+15550123456">(555)&nbsp;012&#8209;3456</a> | Email: <a href="mailto:hello@riverbendyoga.example">hello@riverbendyoga.example</a></p>
     <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
