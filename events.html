@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monthly workshops at Riverbend Yoga Studio and a form to request a spot or more information.">
+  <title>Workshops and Events | Riverbend Yoga Studio</title>
+</head>
+<body>
+  <header>
+    <img src="media/yoga-logo_c.png" alt="Riverbend Yoga Studio logo" width="200" height="145">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Classes and Pricing</a></li>
+        <li><a href="about.html">About Our Studio</a></li>
+        <li><a href="events.html" aria-current="page">Workshops and Events</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Workshops and Events</h1>
+    <p>Our monthly workshops are a relaxed way to learn something new, ask questions, and meet other students. Spaces are limited, so request a spot using the form below.</p>
+
+    <figure>
+      <img src="media/yoga-workshop_c.png" alt="Smiling students sitting cross-legged on yoga mats in a circle, listening to an instructor during a group workshop" width="600" height="369">
+      <figcaption>Students relaxing together during our Breathing Basics workshop, a friendly introduction to mindful breathing for all levels.</figcaption>
+    </figure>
+
+    <section>
+      <h2>Monthly Workshop List</h2>
+      <ul>
+        <li><strong>January: Yoga for Absolute Beginners</strong> &ndash; Saturday 10 January, 10:00 AM to 12:00 PM. Learn the basic poses, how to use props, and what to expect in a class.</li>
+        <li><strong>February: Breathing Basics</strong> &ndash; Saturday 14 February, 10:00 AM to 11:30 AM. Simple breathing techniques to reduce stress and improve focus.</li>
+        <li><strong>March: Desk Stretch Reset</strong> &ndash; Wednesday 11 March, 6:30 PM to 8:00 PM. Quick stretches busy professionals can use at work.</li>
+        <li><strong>April: Balance and Mobility for Older Adults</strong> &ndash; Saturday 11 April, 10:00 AM to 11:30 AM. Gentle exercises to support steadiness and confidence.</li>
+        <li><strong>May: Restorative Rest and Sleep</strong> &ndash; Friday 15 May, 7:00 PM to 8:30 PM. Calming poses and relaxation to help you sleep well.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Request a Spot</h2>
+      <p>Complete this form to request a place in a workshop or ask about classes. Fields marked with an asterisk (*) are required. There is no payment online; we will contact you to confirm.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Contact Details</legend>
+
+          <p>
+            <label for="full-name">Full name *</label>
+            <input type="text" id="full-name" name="full-name" required minlength="2" maxlength="60" autocomplete="name">
+          </p>
+
+          <p>
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="name@example.com">
+          </p>
+
+          <p>
+            <label for="phone">Phone number (optional, 10 to 15 digits)</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9 ]{10,15}" autocomplete="tel">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Interest</legend>
+
+          <p>
+            <label for="interest">Class or event you are interested in *</label>
+            <select id="interest" name="interest" required>
+              <option value="">Please choose an option</option>
+              <optgroup label="Workshops">
+                <option value="beginners-workshop">January: Yoga for Absolute Beginners</option>
+                <option value="breathing-workshop">February: Breathing Basics</option>
+                <option value="desk-workshop">March: Desk Stretch Reset</option>
+                <option value="balance-workshop">April: Balance and Mobility for Older Adults</option>
+                <option value="sleep-workshop">May: Restorative Rest and Sleep</option>
+              </optgroup>
+              <optgroup label="Regular Classes">
+                <option value="gentle">Gentle Yoga</option>
+                <option value="vinyasa">Vinyasa Flow</option>
+                <option value="restorative">Restorative Yoga</option>
+                <option value="chair">Chair Yoga</option>
+                <option value="private">Private Session</option>
+              </optgroup>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Experience level *</legend>
+            <p>
+              <input type="radio" id="level-new" name="experience" value="new" required>
+              <label for="level-new">New to yoga</label>
+            </p>
+            <p>
+              <input type="radio" id="level-some" name="experience" value="some">
+              <label for="level-some">Some experience</label>
+            </p>
+            <p>
+              <input type="radio" id="level-regular" name="experience" value="regular">
+              <label for="level-regular">Regular practice</label>
+            </p>
+          </fieldset>
+        </fieldset>
+
+        <fieldset>
+          <legend>How Should We Contact You? *</legend>
+          <p>
+            <input type="radio" id="contact-email" name="contact-method" value="email" required>
+            <label for="contact-email">Email</label>
+          </p>
+          <p>
+            <input type="radio" id="contact-phone" name="contact-method" value="phone">
+            <label for="contact-phone">Phone call</label>
+          </p>
+          <p>
+            <input type="radio" id="contact-text" name="contact-method" value="text">
+            <label for="contact-text">Text message</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Message</legend>
+          <p>
+            <label for="message">Questions, goals, or anything we should know, such as injuries or access needs (up to 500 characters)</label>
+            <textarea id="message" name="message" rows="5" cols="40" maxlength="500"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Request My Spot</button>
+          <button type="reset">Clear Form</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Riverbend Yoga Studio, 12 River Lane, Riverbend</p>
+    <p>Phone: <a href="tel:+15550123456">(555)&nbsp;012&#8209;3456</a> | Email: <a href="mailto:hello@riverbendyoga.example">hello@riverbendyoga.example</a></p>
+    <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
