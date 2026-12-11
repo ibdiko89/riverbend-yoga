@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Nunito:wght@600;700;800&display=swap">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -29,27 +30,36 @@
 
     <section>
       <h2>Class Types</h2>
-      <div class="cards">
 
-        <article>
+      <div class="class-finder" id="class-finder" hidden>
+        <h3 id="finder-heading">Find Your Class</h3>
+        <p>Choose what you are looking for and we will show the classes that suit you. Save your favourite and we will remember it next time, including on the request form.</p>
+        <div class="filter-buttons" id="filter-buttons" role="group" aria-labelledby="finder-heading"></div>
+        <p class="finder-status" id="filter-status" aria-live="polite"></p>
+        <p class="finder-status saved-status" id="saved-status" aria-live="polite"></p>
+      </div>
+
+      <div class="cards" id="class-cards">
+
+        <article data-class="gentle" data-tags="beginner relax joints">
           <h3>Gentle Yoga</h3>
           <p>Slow, steady movement with plenty of time in each pose. Ideal for beginners, older adults, and anyone returning to exercise. Chair options are offered throughout.</p>
           <p>Level: All levels, including complete beginners</p>
         </article>
 
-        <article>
+        <article data-class="vinyasa" data-tags="strength">
           <h3>Vinyasa Flow</h3>
           <p>A more active class that links breath and movement in a flowing sequence. A good choice for busy professionals who want to build strength and release stress after work.</p>
           <p>Level: Some experience helpful</p>
         </article>
 
-        <article>
+        <article data-class="restorative" data-tags="beginner relax joints">
           <h3>Restorative Yoga</h3>
           <p>A deeply relaxing class using bolsters, blankets, and blocks to support the body in restful poses held for several minutes. Perfect for unwinding and improving sleep.</p>
           <p>Level: All levels</p>
         </article>
 
-        <article>
+        <article data-class="chair" data-tags="beginner joints">
           <h3>Chair Yoga</h3>
           <p>All poses are done seated or standing with the support of a chair. Designed for students with limited mobility or balance concerns.</p>
           <p>Level: All levels</p>
