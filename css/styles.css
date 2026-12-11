@@ -428,6 +428,135 @@ form > p:last-child {
 }
 
 /* =========================================================
+   Touchstone 4 - JavaScript features
+   ========================================================= */
+
+/* ---------- Class finder (services.html) ---------- */
+.class-finder {
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  background-color: var(--teal-tint);
+  border-left: 5px solid var(--gold);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.filter-button,
+.save-button {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  border: 2px solid var(--teal);
+  color: var(--teal);
+  font-size: 0.95rem;
+}
+
+.filter-button[aria-pressed="true"] {
+  background-color: var(--teal);
+  border-color: var(--teal);
+  color: var(--cream);
+}
+
+.finder-status {
+  margin: 0;
+  font-weight: 700;
+  color: var(--teal);
+}
+
+.saved-status {
+  margin-top: 0.25rem;
+  font-weight: 400;
+  color: var(--charcoal);
+}
+
+.cards article[hidden] {
+  display: none;
+}
+
+.cards article.is-favourite {
+  outline: 3px solid var(--gold);
+  outline-offset: -3px;
+}
+
+.save-button {
+  margin-top: 0.75rem;
+}
+
+.save-button[aria-pressed="true"] {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: var(--charcoal);
+}
+
+/* ---------- Form validation (events.html) ----------
+   Dark red is used only for error messages so problems stand out. */
+.error-message {
+  display: block;
+  margin-top: 0.3rem;
+  color: #a4262c;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.error-message:empty {
+  display: none;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: #a4262c;
+}
+
+input[type="radio"][aria-invalid="true"] {
+  outline: 2px solid #a4262c;
+  outline-offset: 2px;
+}
+
+.char-count {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.form-status {
+  margin-top: 1rem;
+  border-radius: var(--radius);
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status.is-error,
+.form-status.is-success,
+.form-status.is-info {
+  padding: 1rem 1.25rem;
+  font-weight: 700;
+}
+
+.form-status.is-error {
+  border: 2px solid #a4262c;
+  color: #a4262c;
+}
+
+.form-status.is-success {
+  background-color: var(--teal);
+  color: var(--cream);
+}
+
+.form-status.is-info {
+  background-color: var(--teal-tint);
+  border-left: 5px solid var(--gold);
+  color: var(--charcoal);
+}
+
+/* =========================================================
    Tablet and up (768px+)
    ========================================================= */
 @media (min-width: 768px) {
